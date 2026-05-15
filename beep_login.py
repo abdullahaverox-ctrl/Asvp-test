@@ -61,11 +61,11 @@ def test_beep_full_flow():
         print("✅ Navigated to Direct Chat Room.")
 
         chat_box = wait.until(EC.presence_of_element_located((By.XPATH, "//div[@contenteditable='true' and @role='textbox']")))
-        chat_box.send_keys("hiii i am abdullah jutt")
-        chat_box.send_keys(Keys.ENTER)
+        chat_box.send_keys("hiii i am abdullah jut")
+        chat_box.send_keys(Ke
         print("✅ Sent first message.")
 
-        print("⏳ Waiting for opponent to accept invitation...")
+        print("⏳ Waiting for opponent to accept 890879898...")
         try:
             WebDriverWait(driver, 120).until(
                 EC.invisibility_of_element_located((By.XPATH, "//div[contains(text(),'waiting for opponent')]"))
