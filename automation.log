@@ -1,0 +1,18 @@
+2025-04-23 11:56:33,570 - INFO - ====== WebDriver manager ======
+2025-04-23 11:56:35,660 - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-23 11:56:35,849 - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-23 11:56:36,027 - INFO - Driver [C:\Users\usetr\.wdm\drivers\chromedriver\win64\131.0.6778.264\chromedriver-win32/chromedriver.exe] found in cache
+2025-04-24 12:14:03,522 - INFO - ====== WebDriver manager ======
+2025-04-24 12:14:04,497 - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-24 12:14:04,718 - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-24 12:14:04,870 - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-24 12:14:05,255 - INFO - WebDriver version 131.0.6778.264 selected
+2025-04-24 12:14:05,259 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/131.0.6778.264/win32/chromedriver-win32.zip
+2025-04-24 12:14:05,259 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/131.0.6778.264/win32/chromedriver-win32.zip
+2025-04-24 12:14:05,570 - INFO - Driver downloading response is 200
+2025-04-24 12:14:07,664 - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-24 12:14:07,934 - INFO - Driver has been saved in cache [C:\Users\usetr\.wdm\drivers\chromedriver\win64\131.0.6778.264]
+2025-04-24 12:15:45,781 - INFO - ====== WebDriver manager ======
+2025-04-24 12:15:46,724 - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-24 12:15:46,889 - INFO - Get LATEST chromedriver version for google-chrome
+2025-04-24 12:15:47,026 - INFO - Driver [C:\Users\usetr\.wdm\drivers\chromedriver\win64\131.0.6778.264\chromedriver-win32/chromedriver.exe] found in cache
